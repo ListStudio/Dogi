@@ -1,0 +1,6 @@
+{
+  "name": "OFFTUBE",
+  "description": "Premium, fully offline native local video player with intuitive folder-scanning, automatic playback-position saves, dark YouTube-style design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
